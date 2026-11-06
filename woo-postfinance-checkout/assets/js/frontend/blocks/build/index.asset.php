@@ -1,1 +1,9 @@
-<?php return array('dependencies' => array('@woocommerce/blocks-registry', 'react', 'wp-polyfill'), 'version' => 'e48fc036e8e6f3f433bb');
+<?php return array(
+	'dependencies' => array(
+		'@woocommerce/blocks-registry',
+		'react',
+		'react-jsx-runtime',
+		'wp-polyfill'
+	),
+	'version' => '4e0bf953cf2026da18e5'
+);

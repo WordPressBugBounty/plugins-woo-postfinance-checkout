@@ -1,9 +1,9 @@
-=== PostFinance Checkout ===
+=== PostFinance Checkout for Woocommerce ===
 Contributors: PostFinance Ltd
 Tags: payment, PostFinance Checkout, e-commerce, invoice, psp
 Requires at least: 6.0
-Tested up to: 6.7
-Stable tag: 3.4.7
+Tested up to: 7.1.2
+Stable tag: 3.4.11
 License: Apache-2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -81,7 +81,7 @@ Benefit from the following features when you use Checkout:
 * Get started
 
 == Links to instructions/tutorials ==
-[here](https://plugin-documentation.postfinance-checkout.ch/pfpayments/woocommerce/3.4.7/docs/en/documentation.html).
+[here](https://plugin-documentation.postfinance-checkout.ch/pfpayments/woocommerce/3.4.11/docs/en/documentation.html).
 
 == About us ==
 PostFinance is one of Switzerland’s leading financial institutions and is a reliable financial partner for around 2.5 million private and business customers. We offer our customers fresh solutions and smart innovations.
@@ -112,6 +112,11 @@ Enquiries about our privacy policy can be made on the PostFinance Checkout priva
 == Terms of use ==
 Enquiries about our terms of use can be made on the PostFinance Checkout terms of use site.
 
+== Features ==
+
+Finance Checkout is a all-in-one payment solution from the PostFinance with a single contract. It supports PostFinance Card, PostFinance E-Finance, Visa, Mastercard and Twint.
+
+
 == Installation ==
 **Minimum Requirements**
 * PHP version 7.4 or greater
@@ -131,13 +136,19 @@ Enquiries about our terms of use can be made on the PostFinance Checkout terms o
 4. Payment methods appear in checkout.
 
 
+== Frequently Asked Questions ==
+
+= Where can I report issues? =
+
+If you have an issue please check with PostFinance to resolve the issue. See [PostFinance Checkout](https://postfinance.ch/checkout).
+
+
 == Changelog ==
 Initial release with multilingual readme integration.
 
-= 3.4.6 - July 7th 2026 =
-- [Feature] Tested against WooCommerce 11.0.1
-- [BugFix] Fixed race condition leading to failure to load pre selected payment fields
-- [Tested Against] PHP 8.4.20
-- [Tested Against] Wordpress 7
-- [Tested Against] Woocommerce 11.0.1
-- [Tested Against] PHP SDK 4.9.1
+= 3.4.11 - October 29th 2026 =
+- [BugFix] Fixed error with potential attack vector leading to too many requests error and api user suspension
+- [Tested Against] PHP 8.4.27
+- [Tested Against] Wordpress 7.1.4
+- [Tested Against] Woocommerce 11.2.1
+- [Tested Against] PHP SDK 4.9.2
